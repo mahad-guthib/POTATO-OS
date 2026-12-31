@@ -8,8 +8,10 @@ jobs:
       - run: sudo bash build-potatoos.sh
       - run: sudo rm PotatoOS-1.0-amd64.iso
       - run: sudo bash upgrade-potatoos.sh
+      - run: sudo rm PotatoOS-1.1-amd64.iso
+      - run: sudo bash calamares-potatoos.sh
       - uses: actions/upload-artifact@v4
         with:
           name: PotatoOS
-          path: PotatoOS-1.1-amd64.iso
+          path: PotatoOS-1.2-amd64.iso
           compression-level: 0
