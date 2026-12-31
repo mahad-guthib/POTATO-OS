@@ -34,7 +34,7 @@ done
 
 cat > "$R/tmp/setup.sh" <<'CHROOT'
 set -euo pipefail
-export DEBIAN_FRONTEND=noninteractive HOME=/root LC_ALL=C SUDO_USER=root USER=root LOGNAME=root
+export DEBIAN_FRONTEND=noninteractive HOME=/root LC_ALL=C SUDO_USER=root USER=root LOGNAME=root TERM=xterm
 apt-get update
 apt-get install -y linux-generic casper initramfs-tools sudo locales \
   xorg lightdm lightdm-gtk-greeter \
